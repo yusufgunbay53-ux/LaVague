@@ -182,9 +182,9 @@ def extract_next_engine(text: str, next_engines: List[str] = DEFAULT_ENGINES) ->
 def extract_and_eval(string, extract_list=True):
     # Regular expression to match a list inside a string
     if extract_list:
-        regex = r"\[.*?\]"
+        regex = r"\[.*\]"
     else:
-        regex = r"\{.*?\}"
+        regex = r"\{.*\}"
     match = re.search(regex, string, re.DOTALL)
     if match:
         list_string = match.group(0)

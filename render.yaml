@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: lavague-app
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: PORT
+        value: 7860
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: LAVAGUE_TELEMETRY
+        value: "NONE"
